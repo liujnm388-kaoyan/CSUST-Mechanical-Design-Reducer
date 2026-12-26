@@ -1,0 +1,9 @@
+*.bak
+*.dwl
+*.dwl2
+*.log
+~$*
+.DS_Store
+Thumbs.db
+__pycache__/
+*.tmp
