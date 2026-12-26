@@ -6,13 +6,13 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/CSUST-Mechanical%20Design-1e40af?style=flat-square" alt="CSUST">
-  <a href="https://github.com/liujnm388-bot/CSUST-Mechanical-Design-Reducer/stargazers">
-    <img src="https://img.shields.io/github/stars/liujnm388-bot/CSUST-Mechanical-Design-Reducer?style=flat-square&logo=github&label=Stars&color=f59e0b" alt="GitHub Stars">
+  <a href="https://github.com/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/stargazers">
+    <img src="https://img.shields.io/github/stars/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer?style=flat-square&logo=github&label=Stars&color=f59e0b" alt="GitHub Stars">
   </a>
-  <a href="https://github.com/liujnm388-bot/CSUST-Mechanical-Design-Reducer/releases">
-    <img src="https://img.shields.io/github/downloads/liujnm388-bot/CSUST-Mechanical-Design-Reducer/total?style=flat-square&logo=github&label=Downloads&color=10b981" alt="Total Downloads">
+  <a href="https://github.com/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/releases">
+    <img src="https://img.shields.io/github/downloads/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/total?style=flat-square&logo=github&label=Downloads&color=10b981" alt="Total Downloads">
   </a>
-  <img src="https://komarev.com/ghpvc/?username=liujnm388-bot-CSUST-Reducer&label=Views&color=3b82f6&style=flat-square" alt="Views">
+  <img src="https://komarev.com/ghpvc/?username=liujnm388-kaoyan-CSUST-Reducer&label=Views&color=3b82f6&style=flat-square" alt="Views">
   <a href="./LICENSE">
     <img src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-6366f1?style=flat-square" alt="License">
   </a>
@@ -100,16 +100,16 @@ flowchart LR
 
 ## 📦 全量资源分类下载中心（Releases）
 
-为保持主仓库轻快秒开，并方便大家按需一键打包下载，**全部可编辑 DWG 源文件、完整 PDF 说明书、课程课件与三维建模零件均分类打包托管在 [GitHub Releases v1.0.0](https://github.com/liujnm388-bot/CSUST-Mechanical-Design-Reducer/releases/tag/v1.0.0)**：
+为保持主仓库轻快秒开，并方便大家按需一键打包下载，**全部可编辑 DWG 源文件、完整 PDF 说明书、课程课件与三维建模零件均分类打包托管在 [GitHub Releases v1.0.0](https://github.com/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/releases/tag/v1.0.0)**：
 
 | 压缩包 | 核心内容清单 | 文件数 / 体积 | 下载入口与实时计数 |
 | :--- | :--- | :---: | :---: |
-| **🎁 包 1：本人完整成品全套** | 脱敏 A1 装配图（国标 180×56 接续明细栏，DWG/PDF/PNG）、A3 低速轴与大齿轮零件图、两轴草图、41 页说明书 PDF、计算稿、弯扭合成图、传动方案简图 | 34 个文件<br>`23.01 MB` | [![下载包1](https://img.shields.io/github/downloads/liujnm388-bot/CSUST-Mechanical-Design-Reducer/v1.0.0/Release-01-Full-Helical-Reducer-a125-v1.0.zip?style=flat-square&label=Downloads&color=10b981)](https://github.com/liujnm388-bot/CSUST-Mechanical-Design-Reducer/releases/download/v1.0.0/Release-01-Full-Helical-Reducer-a125-v1.0.zip)<br>[👉 一键下载 Release-01](https://github.com/liujnm388-bot/CSUST-Mechanical-Design-Reducer/releases/download/v1.0.0/Release-01-Full-Helical-Reducer-a125-v1.0.zip) |
-| **📐 包 2：国标表头与指导课件** | GB/T 10609.1 空白 180×56 标题栏与接续明细栏（DWG/DXF/PDF）、37 页课程总指南 PPT、**130 页核查资料汇编（指导书附表 + 教材查表 + 轴设计 PPT）**、2 张纸质样图 | 7 个文件<br>`30.52 MB` | [![下载包2](https://img.shields.io/github/downloads/liujnm388-bot/CSUST-Mechanical-Design-Reducer/v1.0.0/Release-02-GBT10609-TitleBlock-And-Course-Guides-v1.0.zip?style=flat-square&label=Downloads&color=3b82f6)](https://github.com/liujnm388-bot/CSUST-Mechanical-Design-Reducer/releases/download/v1.0.0/Release-02-GBT10609-TitleBlock-And-Course-Guides-v1.0.zip)<br>[👉 一键下载 Release-02](https://github.com/liujnm388-bot/CSUST-Mechanical-Design-Reducer/releases/download/v1.0.0/Release-02-GBT10609-TitleBlock-And-Course-Guides-v1.0.zip) |
-| **🗂️ 包 3：5 套往届参考图纸与说明书** | 中心距 139 单级斜齿轮 A1 图、单级圆柱齿轮 3 图+Word 说明书、7206AC+7209AC 全套 3 图、课设 B 装配图+54 页 Word 说明书、**单级圆锥齿轮**全套 3 图+49 页 Word 说明书（全部深度脱敏） | 21 个文件<br>`4.00 MB` | [![下载包3](https://img.shields.io/github/downloads/liujnm388-bot/CSUST-Mechanical-Design-Reducer/v1.0.0/Release-03-5-Reference-Cases-Drawings-And-Reports-v1.0.zip?style=flat-square&label=Downloads&color=8b5cf6)](https://github.com/liujnm388-bot/CSUST-Mechanical-Design-Reducer/releases/download/v1.0.0/Release-03-5-Reference-Cases-Drawings-And-Reports-v1.0.zip)<br>[👉 一键下载 Release-03](https://github.com/liujnm388-bot/CSUST-Mechanical-Design-Reducer/releases/download/v1.0.0/Release-03-5-Reference-Cases-Drawings-And-Reports-v1.0.zip) |
-| **🧊 包 4：三维建模零件包 (PRT)** | 去重清理后的 61 个减速器三维建模 `.prt` 零件与装配体（箱座、箱盖、齿轮、轴、轴承、端盖、油标、通气器、挡油环等） | 61 个文件<br>`8.94 MB` | [![下载包4](https://img.shields.io/github/downloads/liujnm388-bot/CSUST-Mechanical-Design-Reducer/v1.0.0/Release-04-3D-PRT-Models-61-Parts-v1.0.zip?style=flat-square&label=Downloads&color=f59e0b)](https://github.com/liujnm388-bot/CSUST-Mechanical-Design-Reducer/releases/download/v1.0.0/Release-04-3D-PRT-Models-61-Parts-v1.0.zip)<br>[👉 一键下载 Release-04](https://github.com/liujnm388-bot/CSUST-Mechanical-Design-Reducer/releases/download/v1.0.0/Release-04-3D-PRT-Models-61-Parts-v1.0.zip) |
+| **🎁 包 1：本人完整成品全套** | 脱敏 A1 装配图（国标 180×56 接续明细栏，DWG/PDF/PNG）、A3 低速轴与大齿轮零件图、两轴草图、41 页说明书 PDF、计算稿、弯扭合成图、传动方案简图 | 34 个文件<br>`23.01 MB` | [![下载包1](https://img.shields.io/github/downloads/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/v1.0.0/Release-01-Full-Helical-Reducer-a125-v1.0.zip?style=flat-square&label=Downloads&color=10b981)](https://github.com/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/releases/download/v1.0.0/Release-01-Full-Helical-Reducer-a125-v1.0.zip)<br>[👉 一键下载 Release-01](https://github.com/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/releases/download/v1.0.0/Release-01-Full-Helical-Reducer-a125-v1.0.zip) |
+| **📐 包 2：国标表头与指导课件** | GB/T 10609.1 空白 180×56 标题栏与接续明细栏（DWG/DXF/PDF）、37 页课程总指南 PPT、**130 页核查资料汇编（指导书附表 + 教材查表 + 轴设计 PPT）**、2 张纸质样图 | 7 个文件<br>`30.52 MB` | [![下载包2](https://img.shields.io/github/downloads/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/v1.0.0/Release-02-GBT10609-TitleBlock-And-Course-Guides-v1.0.zip?style=flat-square&label=Downloads&color=3b82f6)](https://github.com/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/releases/download/v1.0.0/Release-02-GBT10609-TitleBlock-And-Course-Guides-v1.0.zip)<br>[👉 一键下载 Release-02](https://github.com/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/releases/download/v1.0.0/Release-02-GBT10609-TitleBlock-And-Course-Guides-v1.0.zip) |
+| **🗂️ 包 3：5 套往届参考图纸与说明书** | 中心距 139 单级斜齿轮 A1 图、单级圆柱齿轮 3 图+Word 说明书、7206AC+7209AC 全套 3 图、课设 B 装配图+54 页 Word 说明书、**单级圆锥齿轮**全套 3 图+49 页 Word 说明书（全部深度脱敏） | 21 个文件<br>`4.00 MB` | [![下载包3](https://img.shields.io/github/downloads/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/v1.0.0/Release-03-5-Reference-Cases-Drawings-And-Reports-v1.0.zip?style=flat-square&label=Downloads&color=8b5cf6)](https://github.com/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/releases/download/v1.0.0/Release-03-5-Reference-Cases-Drawings-And-Reports-v1.0.zip)<br>[👉 一键下载 Release-03](https://github.com/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/releases/download/v1.0.0/Release-03-5-Reference-Cases-Drawings-And-Reports-v1.0.zip) |
+| **🧊 包 4：三维建模零件包 (PRT)** | 去重清理后的 61 个减速器三维建模 `.prt` 零件与装配体（箱座、箱盖、齿轮、轴、轴承、端盖、油标、通气器、挡油环等） | 61 个文件<br>`8.94 MB` | [![下载包4](https://img.shields.io/github/downloads/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/v1.0.0/Release-04-3D-PRT-Models-61-Parts-v1.0.zip?style=flat-square&label=Downloads&color=f59e0b)](https://github.com/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/releases/download/v1.0.0/Release-04-3D-PRT-Models-61-Parts-v1.0.zip)<br>[👉 一键下载 Release-04](https://github.com/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/releases/download/v1.0.0/Release-04-3D-PRT-Models-61-Parts-v1.0.zip) |
 
-> 💬 **致来找资料的同学**：这套资料从重绘精确 180×56 国标标题栏、接续明细栏、逐段校核尺寸闭环，到对 6 套资料 120 多个文件做底层深度脱敏，耗费了不少通宵。全部压缩包均免费开放下载；如果这份仓库帮你少走了弯路、省下了改图时间，**欢迎顺手点亮右上角一颗 ⭐ Star 收藏防走丢**，也能让下一届长沙理工的同学更容易搜到它！如果画图卡壳，随时在 [Issues](https://github.com/liujnm388-bot/CSUST-Mechanical-Design-Reducer/issues) 留言交流。
+> 💬 **致来找资料的同学**：这套资料从重绘精确 180×56 国标标题栏、接续明细栏、逐段校核尺寸闭环，到对 6 套资料 120 多个文件做底层深度脱敏，耗费了不少通宵。全部压缩包均免费开放下载；如果这份仓库帮你少走了弯路、省下了改图时间，**欢迎顺手点亮右上角一颗 ⭐ Star 收藏防走丢**，也能让下一届长沙理工的同学更容易搜到它！如果画图卡壳，随时在 [Issues](https://github.com/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/issues) 留言交流。
 
 ---
 
@@ -200,7 +200,7 @@ CSUST-Mechanical-Design-Reducer/
 
 <div align="center">
 
-[![Star History Chart](https://api.star-history.com/svg?repos=liujnm388-bot/CSUST-Mechanical-Design-Reducer&type=Date)](https://star-history.com/#liujnm388-bot/CSUST-Mechanical-Design-Reducer&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer&type=Date)](https://star-history.com/#liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer&Date)
 
 <br>
 

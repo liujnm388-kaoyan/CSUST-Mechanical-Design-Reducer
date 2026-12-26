@@ -21,4 +21,4 @@
 ## 3. 自动化核验与反馈
 发布前已对仓库主目录及 4 个 Release 压缩包内全部文件执行自动化隐私零残留审计，敏感关键词、手机号、学号、PDF/Word 作者元数据与图片 EXIF 均为 **0 命中**，并对关键标题栏和封面页面完成了人工视觉复核。
 
-如你在浏览过程中发现任何潜在遗漏或涉及权益问题，请直接提交 [GitHub Issue](https://github.com/liujnm388-bot/CSUST-Mechanical-Design-Reducer/issues)，作者会在第一时间核查并处理。
+如你在浏览过程中发现任何潜在遗漏或涉及权益问题，请直接提交 [GitHub Issue](https://github.com/liujnm388-kaoyan/CSUST-Mechanical-Design-Reducer/issues)，作者会在第一时间核查并处理。
