@@ -196,6 +196,8 @@ CSUST-Mechanical-Design-Reducer/
 
 如果你也刚做完机械设计课设，手头有 **二级圆柱齿轮减速器、蜗杆减速器或其他中心距** 的脱敏图纸/三维模型，非常欢迎提交 Pull Request 或在 Issues 分享，让这份长沙理工课设指南越滚越全！
 
+📫 **联系方式**：[3881124374@qq.com](mailto:3881124374@qq.com)。平时课业较忙，有时没来得及回复，不忙的时候又容易忘掉，如果长时间没回，欢迎再发第二封提醒一下。整理不易，如果帮到了你，求个右上角 ⭐ Star 收藏！
+
 <div align="center">
 
 [![Star History Chart](https://api.star-history.com/svg?repos=liujnm388-bot/CSUST-Mechanical-Design-Reducer&type=Date)](https://star-history.com/#liujnm388-bot/CSUST-Mechanical-Design-Reducer&Date)
